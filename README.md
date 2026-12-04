@@ -40,3 +40,7 @@ New application code: MIT (LICENSE). Shared shell common/ui.js and common/style.
 External runtime: Vosk API and vosk-model-small-en-us-0.15 (Apache-2.0); Tesseract and tessdata (Apache-2.0); Pillow (HPND); FFmpeg installed by the server's Ubuntu package manager (license depends on packaged build). Models are downloaded from the official source and are not committed. All sample images and audio script are fictional and created for these demos; audio is local synthetic speech, not a person's voice recording.
 
 Do not treat matching suggestions as accounting actions, manual redaction as guaranteed anonymity, OCR/ASR confidence as accuracy, or packing as a global optimum. See each project's walkthrough for limits. SafeSpace's website has conflicting creation dates; actual work date is disclosed without backdating.
+
+## Optional video asset
+
+QuietCaption includes an 80-second screenshot walkthrough at caption/demo.mp4. It uses actual app screenshots, the synthetic sample audio and actual fixture subtitle output, and is not a continuous screen recording. The dedicated HTTPS Nginx route serves it with byte-range support. To use the supplied Nginx configuration, copy caption/demo.mp4 to /var/www/fieldworks-media/quietcaption-demo.mp4 (readable by Nginx). This media route is optional for OCR/ASR operation.
